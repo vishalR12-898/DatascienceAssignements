@@ -1,0 +1,4 @@
+Algorithm,Number of Clusters,Silhouette Score
+K-Means,2,0.31906262832560744
+Hierarchical,2,0.2716744725241125
+DBSCAN,2,0.249842202845151
